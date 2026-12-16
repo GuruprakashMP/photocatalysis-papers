@@ -82,6 +82,39 @@
   "added": "2026-12-04"
  },
  {
+  "id": "f29baedace3d5040",
+  "title": "Tri-facet engineering of NH 2 -MIL-125(Ti) for efficient photocatalytic H 2 O 2 production via oxygen reduction",
+  "authors": [
+   "Jiahui Wan",
+   "Qiqi Li",
+   "Hualan Zhou",
+   "Shuxiang Lü",
+   "Xiaoyuan Liao",
+   "Yan Jiang",
+   "Zhen Li",
+   "Yue Yao"
+  ],
+  "journal": "Reaction Chemistry & Engineering",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6re00336b",
+  "url": "https://doi.org/10.1039/d6re00336b",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Tianjin University of Science and Technology",
+   "Jiangsu Ocean University"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "f0c3dc7405b99f01",
   "title": "Confinement of a reducing organic dye in UiO-67-type metal–organic frameworks by one-pot solvothermal treatment toward enhanced photocatalytic C–H arylation of pyrroles via a ConPET process",
   "authors": [
@@ -1018,6 +1051,40 @@
   "added": "2026-12-08"
  },
  {
+  "id": "c0137330720a6af3",
+  "title": "Engineering active sites and charge separation of BiOClaIb ultrathin nanosheets for efficient enrofloxacin photodegradation",
+  "authors": [
+   "Cheng Liu",
+   "Qi Chen",
+   "Jiayang Zheng",
+   "Yachao Zhu",
+   "Keliang Wang",
+   "Yujun Guo",
+   "Guangning Wu",
+   "Ling Wu"
+  ],
+  "journal": "Nanoscale",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6nr03897b",
+  "url": "https://doi.org/10.1039/d6nr03897b",
+  "source": "openalex",
+  "categories": [
+   "Pollutant Degradation",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Photocatalysis",
+   "Photodegradation",
+   "Wastewater"
+  ],
+  "relevance_score": 80,
+  "affiliations": [],
+  "added": "2026-12-16"
+ },
+ {
   "id": "be40695ff1c6cee2",
   "title": "Solvothermal synthesis of Al₂O₃/NiS₂/CuS nanocomposites: Phase structure, visible-light photocatalysis and aqueous electrochemical performance",
   "authors": [
@@ -1451,6 +1518,47 @@
   "relevance_score": 70,
   "affiliations": [],
   "added": "2026-10-23"
+ },
+ {
+  "id": "a4306930b283513b",
+  "title": "A continuous-flow microreactor for assessing photocatalytic electrospun membranes in the removal of pollutants from water",
+  "authors": [
+   "Ana L. Eusebi",
+   "Paola M. Carraro",
+   "Marcela V. Martin",
+   "Claudio L. A. Berli",
+   "Daniel Ballesteros-Plata",
+   "Enrique Rodríguez-Castellón",
+   "Gerardo Fabián Goya",
+   "Griselda A. Eimer",
+   "María Lucila Satuf",
+   "Tamara Belén BENZAQUÉN"
+  ],
+  "journal": "Reaction Chemistry & Engineering",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6re00328a",
+  "url": "https://doi.org/10.1039/d6re00328a",
+  "source": "openalex",
+  "categories": [
+   "Pollutant Degradation",
+   "Reactor Engineering & Scale-up"
+  ],
+  "tags": [
+   "Immobilization",
+   "Photocatalysis",
+   "Pollutants"
+  ],
+  "relevance_score": 64,
+  "affiliations": [
+   "Consejo Nacional de Investigaciones Científicas y Técnicas",
+   "Instituto de Desarrollo Tecnológico para la Industria Química",
+   "National Technological University",
+   "Universidad de Málaga",
+   "Instituto de Nanociencia y Materiales de Aragón"
+  ],
+  "added": "2026-12-16"
  },
  {
   "id": "9ac5f34e6247c66a",
@@ -2535,6 +2643,43 @@
   "added": "2026-10-20"
  },
  {
+  "id": "6826904f7c322086",
+  "title": "Photocatalytic hydrogen evolution with single-atom cocatalyst-loaded graphitic carbon nitride: understanding the electronic metal–support interaction-mediated charge-transfer dynamics",
+  "authors": [
+   "Harshit Gupta",
+   "Ajit Kumar Singh",
+   "Sagnik Mukherjee",
+   "Arindam Indra"
+  ],
+  "journal": "Journal of Materials Chemistry A",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6ta07537a",
+  "url": "https://doi.org/10.1039/d6ta07537a",
+  "source": "openalex",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Hydrogen Evolution",
+   "g-C3N4 & Carbon Materials",
+   "Mechanism & Charge Dynamics"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Charge Separation",
+   "Co-catalysts",
+   "Hydrogen Evolution",
+   "Photocatalysis",
+   "Single-Atom Catalysts",
+   "g-C3N4"
+  ],
+  "relevance_score": 82,
+  "affiliations": [
+   "Indian Institute of Technology BHU"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "658c4280589b3990",
   "title": "Rational integration of donor–acceptor skeletons and low-symmetry metal coordination sites in covalent organic frameworks for highly efficient photocatalytic CO 2 reduction to CO",
   "authors": [
@@ -2944,6 +3089,35 @@
   "relevance_score": 82,
   "affiliations": [],
   "added": "2026-11-22"
+ },
+ {
+  "id": "3ee22b57e243277a",
+  "title": "Copper Carbene-Metal-Amido complexes for energy transfer photocatalysis: ligand effects and reactivity",
+  "authors": [
+   "Tommaso Ruggiero",
+   "Yi-Jyun Lien",
+   "Francis Bru",
+   "Kristof Van Hecke",
+   "Mark E. Thompson",
+   "Steven P. Nolan",
+   "Catherine S. J. Cazin"
+  ],
+  "journal": "Dalton Transactions",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6dt02737g",
+  "url": "https://doi.org/10.1039/d6dt02737g",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-16"
  },
  {
   "id": "3d253a75ab6a535e",
