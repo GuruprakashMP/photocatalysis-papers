@@ -221,6 +221,78 @@
   "added": "2026-11-12"
  },
  {
+  "id": "eea201f8c3dc2392",
+  "title": "A Covalently Engineered Metal-Free Donar-Acceptor Photocatalytic Framework: Unlocking Bifunctional Application for CO2 Reduction and Aerobic Sulfide Oxidation Under Visible Light",
+  "authors": [
+   "Jyoti Agrawal",
+   "Rajesh Kumar Yadav",
+   "Vitthal L. Gole",
+   "Kanchan Sharma",
+   "Shaifali Mishra",
+   "Anushka Pandey",
+   "Rahul Maddhesiya",
+   "Pragya Singh",
+   "Anurag Rai",
+   "Jin-Ook Baeg"
+  ],
+  "journal": "Sustainable Energy & Fuels",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6se01381c",
+  "url": "https://doi.org/10.1039/d6se01381c",
+  "source": "openalex",
+  "categories": [
+   "CO2 Reduction",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "CO2 Reduction",
+   "Photocatalysis",
+   "Semiconductors",
+   "Solar Light",
+   "Visible Light"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "eb92a545dd908f6c",
+  "title": "Synergistic modulation of exciton dynamics in carbon nitride by defect-oxygen bridge",
+  "authors": [
+   "Zhipeng Ma",
+   "Hefa Cheng"
+  ],
+  "journal": "Cell Reports Physical Science",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.xcrp.2026.103714",
+  "url": "https://doi.org/10.1016/j.xcrp.2026.103714",
+  "source": "doaj",
+  "categories": [
+   "Water Splitting",
+   "Hydrogen Evolution",
+   "g-C3N4 & Carbon Materials",
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Carbon Nitride",
+   "Hydrogen Evolution",
+   "Light Irradiation",
+   "Photocatalysis",
+   "Quantum Efficiency",
+   "Semiconductors",
+   "Solar Hydrogen",
+   "Visible Light"
+  ],
+  "relevance_score": 88,
+  "affiliations": [],
+  "added": "2026-12-19"
+ },
+ {
   "id": "ea22f33ca74b3fbf",
   "title": "Controlling the charge-transfer excited state of heteroleptic copper(I) complex as energy transfer photosensitizer for visible-light-mediated C-N coupling of aryl bromides at room temperature",
   "authors": [
@@ -438,6 +510,39 @@
   "added": "2026-12-11"
  },
  {
+  "id": "e474ac6ad5943eaa",
+  "title": "Photocatalytic cancer therapy (PCCT): definition, mechanism, and design strategies",
+  "authors": [
+   "Cong Hu",
+   "Yixing Zhao",
+   "Jianhua Xiong",
+   "Xinyan Fu",
+   "Liwen Chen",
+   "Xiaoqiang Chen",
+   "Mingle Li",
+   "Xiaojun Peng"
+  ],
+  "journal": "Chemical Society Reviews",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cs00156d",
+  "url": "https://doi.org/10.1039/d6cs00156d",
+  "source": "openalex",
+  "categories": [
+   "Machine Learning for Photocatalysis"
+  ],
+  "tags": [
+   "Data-Driven",
+   "Photocatalysis"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "Shenzhen University"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "df6b5310991f517f",
   "title": "Electronic structure and interface modulation in Bi 2 WO 6 –carbon nitride heterostructures via transition metal doping for photocatalytic nitrate-to-ammonia conversion",
   "authors": [
@@ -647,6 +752,32 @@
    "King Abdulaziz University"
   ],
   "added": "2026-12-16"
+ },
+ {
+  "id": "d7bd66ccdf1b9676",
+  "title": "Cobalt Nanoparticles Modulate the Electronic Structure and Magnetic Response of Carbon-Doped Boron Nitride for Enhanced Photocatalytic Hydrogen Evolution",
+  "authors": [
+   "Lin-Yi Wu",
+   "Qing-Xian Wu",
+   "Gui-Qiang Li"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.159192",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159192",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-19"
  },
  {
   "id": "d5ba55c8234343fa",
@@ -927,6 +1058,35 @@
   "relevance_score": 63,
   "affiliations": [],
   "added": "2026-11-11"
+ },
+ {
+  "id": "c70106dee1af8eb1",
+  "title": "Energy-Efficient and Sustainable Catalytic Strategies for HMF Oxidation: A Comparative Study of Thermal, Electro-, and Photocatalysis",
+  "authors": [
+   "Runzhao Zhang",
+   "Yao Wang",
+   "Yuhang Xu",
+   "Hong Chen",
+   "Yongdan Li",
+   "Xiaoyi Liu",
+   "Yuanlin Chen"
+  ],
+  "journal": "Catalysis Science & Technology",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6cy00945j",
+  "url": "https://doi.org/10.1039/d6cy00945j",
+  "source": "openalex",
+  "categories": [
+   "General Photocatalysis"
+  ],
+  "tags": [
+   "Photocatalysis"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-19"
  },
  {
   "id": "c66157fbd707a807",
@@ -1281,6 +1441,37 @@
   "relevance_score": 73,
   "affiliations": [],
   "added": "2026-10-23"
+ },
+ {
+  "id": "b91b80f0608abc99",
+  "title": "General Design Rules for Spin-Allowed LMCT Chromophores Derived from Red-Absorbing Ru(III) Complexes",
+  "authors": [
+   "Ignacio Arceo",
+   "Alexia Ripak",
+   "Alejandro Cadranel",
+   "Ludovic Troian-Gautier",
+   "Florencia Di Salvo",
+   "Luis Mario Baraldo",
+   "Pablo Alborés",
+   "German Eduardo Pieslinger",
+   "Pedro O. Abate"
+  ],
+  "journal": "Dalton Transactions",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6dt02565j",
+  "url": "https://doi.org/10.1039/d6dt02565j",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "LMCT"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-19"
  },
  {
   "id": "b8541eae83696faf",
@@ -2282,6 +2473,41 @@
   "added": "2026-11-07"
  },
  {
+  "id": "7bf54f072f6a88fe",
+  "title": "Influence of TiO",
+  "authors": [
+   "C.T. Pringle",
+   "B.A. Witika",
+   "N. Rapulenyane"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.103978",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.103978",
+  "source": "doaj",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Semiconductor Materials",
+   "Photoredox & Organic Synthesis",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Hydroxyl Radicals",
+   "Photocatalysis",
+   "Radical Chemistry",
+   "TiO2",
+   "Visible Light",
+   "Wastewater",
+   "ZnO"
+  ],
+  "relevance_score": 94,
+  "affiliations": [],
+  "added": "2026-12-19"
+ },
+ {
   "id": "7ad15f224c72783b",
   "title": "Visible-light-induced Difunctionalization of Styrenes with Alkyl Bromide, TBN and DABSO: Rapid and Convenient Synthesis of α-Alkyl sulfonyl Ethenone Oximes",
   "authors": [
@@ -2707,6 +2933,38 @@
   "relevance_score": 73,
   "affiliations": [],
   "added": "2026-11-11"
+ },
+ {
+  "id": "6fd122e8476aaa88",
+  "title": "Structurally Tuned C3N5 via Air Thermal Exfoliation for Improved Photocatalytic Hydrogen Evolution",
+  "authors": [
+   "Xiang-Yu Meng",
+   "Shu-Mei Song",
+   "An-Ying Cheng",
+   "Bin-Bin Hu",
+   "Bao-Cheng Yang",
+   "Teng-Fei Huang",
+   "Rui-Peng Hou",
+   "Li-Sheng Liu",
+   "Shu-Yan Wang"
+  ],
+  "journal": "International Journal of Hydrogen Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.ijhydene.2026.159100",
+  "url": "https://doi.org/10.1016/j.ijhydene.2026.159100",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-19"
  },
  {
   "id": "6e340e7b2d3ec32f",
@@ -3611,6 +3869,42 @@
   "added": "2026-10-10"
  },
  {
+  "id": "2ea3026a7ebd6a43",
+  "title": "Pulsed Laser Deposition of Bandgap‐Tunable CdTe Thin Film Photocatalysts",
+  "authors": [
+   "Ahmet Tuna",
+   "Serap Yiğit Gezgin",
+   "M. A. Basyooni-M. Kabatas",
+   "Hamdi Şükür Kılıç"
+  ],
+  "journal": "ChemistryOpen",
+  "publisher": "Wiley-VCH",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1002/open.70371",
+  "url": "https://doi.org/10.1002/open.70371",
+  "source": "doaj",
+  "categories": [
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation",
+   "Photoredox & Organic Synthesis",
+   "Reactor Engineering & Scale-up",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Dye Degradation",
+   "Immobilization",
+   "Light Irradiation",
+   "Photocatalysis",
+   "ROS",
+   "Radical Chemistry",
+   "Semiconductors"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-19"
+ },
+ {
   "id": "2e7e27f81571c64c",
   "title": "Development of hierarchical rose-shaped nickel-based MOF with polyethylene glycol anchored on rGO matrix for advanced energy storage and photocatalytic dye degradation",
   "authors": [
@@ -3701,6 +3995,37 @@
    "Ton Duc Thang University"
   ],
   "added": "2026-12-08"
+ },
+ {
+  "id": "2a7e45ba6331040e",
+  "title": "PV solid waste derived composite photocatalyst for efficient hydrogen evolution",
+  "authors": [
+   "Ren-Jie Li",
+   "Xiu-Feng Li",
+   "Tian-Hao Xiao",
+   "Zhi-Wei Li",
+   "Pan-Xin Gao",
+   "Feng-Shuo Xi",
+   "Jie Yu",
+   "Wen-Hui Ma"
+  ],
+  "journal": "Solar Energy",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.solener.2026.115361",
+  "url": "https://doi.org/10.1016/j.solener.2026.115361",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-19"
  },
  {
   "id": "2968a40e7bbb5c06",
@@ -4230,5 +4555,35 @@
   "relevance_score": 82,
   "affiliations": [],
   "added": "2026-11-14"
+ },
+ {
+  "id": "001ac48e9b435ceb",
+  "title": "Rapid flow construction of cyano-regulated nano-COFs for efficient seawater photocatalytic hydrogen evolution",
+  "authors": [
+   "Li-Yun Huang",
+   "Zhen-Sui Liu",
+   "Xue Jiang",
+   "Ying Wang",
+   "Mei-Xiang Li",
+   "De-Fei Liu",
+   "Wen-Bing Yuan"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.cej.2026.185213",
+  "url": "https://doi.org/10.1016/j.cej.2026.185213",
+  "source": "semanticscholar",
+  "categories": [
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis"
+  ],
+  "relevance_score": 61,
+  "affiliations": [],
+  "added": "2026-12-19"
  }
 ]
