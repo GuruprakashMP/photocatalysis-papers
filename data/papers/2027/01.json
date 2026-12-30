@@ -33,6 +33,47 @@
   "added": "2026-12-27"
  },
  {
+  "id": "09e444fb155a2ab2",
+  "title": "Photothermal-Enhanced Photocatalytic Hydrogen Evolution: A Review of Materials, Design Strategies, and Mechanistic Insights.",
+  "authors": [
+   "Hengqi Zhao",
+   "Jiaming Fan",
+   "Yuxi Xie",
+   "Shitong Wang",
+   "Wenping Li",
+   "Junying Zhang"
+  ],
+  "journal": "ChemSusChem",
+  "publisher": "",
+  "published": "2027-01-14",
+  "year": 2027,
+  "doi": "10.1002/cssc.71330",
+  "url": "https://doi.org/10.1002/cssc.71330",
+  "source": "pubmed",
+  "categories": [
+   "Hydrogen Evolution",
+   "Water Splitting",
+   "Mechanism & Charge Dynamics",
+   "Reactor Engineering & Scale-up",
+   "Semiconductor Materials",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Charge Separation",
+   "Charge Transfer",
+   "Heterostructures",
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "Photocatalysis",
+   "Scale-up",
+   "Semiconductors",
+   "Water Splitting"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-30"
+ },
+ {
   "id": "a9ab9e58f592afce",
   "title": "Radical-mediated C-C and C-N Bond Construction via Photocatalysis and Electrosynthesis",
   "authors": [
@@ -84,6 +125,39 @@
   "relevance_score": 51,
   "affiliations": [],
   "added": "2026-12-25"
+ },
+ {
+  "id": "f80c144eea0f2658",
+  "title": "Enhanced HMF Photoelectro-oxidation Mediated Green Hydrogen Production by CdS Decorated α-Fe2O3 Catalyst",
+  "authors": [
+   "Soumita Sarkar",
+   "Soumalya Banerjee",
+   "Afsar Ali",
+   "Astam K. Patra"
+  ],
+  "journal": "Nanoscale Advances",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6na01029f",
+  "url": "https://doi.org/10.1039/d6na01029f",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Hydrogen Evolution",
+   "Water Splitting",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "CdS",
+   "Hydrogen Production",
+   "Oxygen Evolution",
+   "Photoelectrochemistry",
+   "Water Splitting"
+  ],
+  "relevance_score": 78,
+  "affiliations": [],
+  "added": "2026-12-30"
  },
  {
   "id": "f711004e6bf9128d",
@@ -1030,6 +1104,42 @@
   "added": "2026-12-19"
  },
  {
+  "id": "d6823af9e92f6a23",
+  "title": "Phase transition-driven enhancement of photocatalytic and antibacterial performance in Eu, Zr co-doped BiFeO",
+  "authors": [
+   "Amit Kumar",
+   "Ganesh Kumar Maurya",
+   "Ajeet Singh",
+   "Sandeep Kumar Chauhan",
+   "Shiva Kant",
+   "Bani Mahanti",
+   "Sandeep Kumar Singh Patel"
+  ],
+  "journal": "Next Materials",
+  "publisher": "Elsevier",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1016/j.nxmate.2026.104350",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104350",
+  "source": "doaj",
+  "categories": [
+   "Co-catalysts & Surface",
+   "Mechanism & Charge Dynamics",
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Doping",
+   "Dye Degradation",
+   "Oxygen Vacancies",
+   "Photocatalysis",
+   "ROS",
+   "Visible Light"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-30"
+ },
+ {
   "id": "d5ba55c8234343fa",
   "title": "Sequentially designed ZIF-8-derived Cu-modified ZnO/g-C3N4 composites for enhanced visible light photocatalysis",
   "authors": [
@@ -1652,6 +1762,36 @@
   "relevance_score": 80,
   "affiliations": [],
   "added": "2026-12-16"
+ },
+ {
+  "id": "bf47256ebdfc1a29",
+  "title": "The Introduction of a Boron Schiff Base (BOSCHIBA) as a Photocatalyst for the Generation of Oxygen-Centered Radicals and Application to the Synthesis of Cephalosporolides F, H and Muscarine",
+  "authors": [
+   "Leonardo Xochicale-Santana",
+   "Fernando Sartillo-Piscil",
+   "Brayan A Contreras-Jerónimo",
+   "Bernardo A. Frontana-Uribe",
+   "Blanca Margarita Muñoz Flores",
+   "Victor Jimenez"
+  ],
+  "journal": "Organic Chemistry Frontiers",
+  "publisher": "Royal Society of Chemistry",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1039/d6qo01672c",
+  "url": "https://doi.org/10.1039/d6qo01672c",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Photoredox",
+   "Radical Chemistry"
+  ],
+  "relevance_score": 71,
+  "affiliations": [],
+  "added": "2026-12-30"
  },
  {
   "id": "be40695ff1c6cee2",
@@ -4274,6 +4414,34 @@
   "relevance_score": 72,
   "affiliations": [],
   "added": "2026-12-25"
+ },
+ {
+  "id": "4ab52fc6199ebb4d",
+  "title": "A Photocatalytic Pathway for Pollutant Degradation: Mechanistic Insights.",
+  "authors": [
+   "Tran van Khanh",
+   "Nguyen Manh Truong",
+   "Huynh Kim Phung",
+   "Le Phuong Long"
+  ],
+  "journal": "Water environment research : a research publication of the Water Environment Federation",
+  "publisher": "",
+  "published": "2027-01-01",
+  "year": 2027,
+  "doi": "10.1002/wer.70742",
+  "url": "https://doi.org/10.1002/wer.70742",
+  "source": "pubmed",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photocatalysis",
+   "Photodegradation",
+   "Pollutants"
+  ],
+  "relevance_score": 74,
+  "affiliations": [],
+  "added": "2026-12-30"
  },
  {
   "id": "46454c95cbc1473a",
