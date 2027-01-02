@@ -252,6 +252,41 @@
   "added": "2027-01-01"
  },
  {
+  "id": "7d1cf1661df78b14",
+  "title": "Strain-relaxed orbital fidelity in a weakly coupled CsPbBr3@ZIF-8 van der Waals heterojunction enables spatially decoupled photoredox catalysis",
+  "authors": [
+   "Tongyi Yang",
+   "Yuqi Fu",
+   "Xinjue Zou",
+   "Qian-qian Jia",
+   "Haifeng Chen",
+   "Zechong Guo",
+   "Xiujie Wang",
+   "Li-Zhi Huang"
+  ],
+  "journal": "Applied Surface Science",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1016/j.apsusc.2026.169451",
+  "url": "https://doi.org/10.1016/j.apsusc.2026.169451",
+  "source": "openalex",
+  "categories": [
+   "Photoredox & Organic Synthesis",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Heterojunctions",
+   "Photoredox"
+  ],
+  "relevance_score": 58,
+  "affiliations": [
+   "Jiangsu University of Science and Technology",
+   "Wuhan University"
+  ],
+  "added": "2027-01-02"
+ },
+ {
   "id": "7aa330523452e4ee",
   "title": "Application of GO-based Composites in Antibiotic removal for Water Treatment",
   "authors": [
@@ -346,6 +381,47 @@
   "relevance_score": 70,
   "affiliations": [],
   "added": "2027-01-01"
+ },
+ {
+  "id": "3b44047391914c69",
+  "title": "Investigation of Gallium Oxyhydroxide as a Potential Photocatalyst for Hydrogen Production",
+  "authors": [
+   "Tabitha Penina Alango",
+   "Kholiswa Yokwana",
+   "Cabangani Donga",
+   "Duke Ateyh Oeba",
+   "Olayemi Jola Fakayode",
+   "Pontsho S. Mbule",
+   "Bakang Moses Mothudi",
+   "Nilanthy Balakrishnan",
+   "Luyanda Lunga Noto"
+  ],
+  "journal": "ChemistrySelect",
+  "publisher": "Wiley",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1002/slct.75751",
+  "url": "https://doi.org/10.1002/slct.75751",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Water Splitting",
+   "Hydrogen Evolution"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Hydrogen Production",
+   "Photocatalysis",
+   "Photoelectrochemistry",
+   "Water Splitting"
+  ],
+  "relevance_score": 100,
+  "affiliations": [
+   "University of South Africa",
+   "Egerton University",
+   "Keele University"
+  ],
+  "added": "2027-01-02"
  },
  {
   "id": "38b8f1894cf92dc9",
@@ -452,6 +528,76 @@
   "relevance_score": 61,
   "affiliations": [],
   "added": "2027-01-01"
+ },
+ {
+  "id": "020aec9019eb88fc",
+  "title": "Effect of Fe, Co, and Co/Fe Doping on the Photoelectrochemical Performance of Electrodeposited ZnO Nanoparticle Photoanodes",
+  "authors": [
+   "Mariam Ahmed Abdelaziz Mohamed Elbayoumi"
+  ],
+  "journal": "Oxford Journal of Student Scholarship",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.65161/recu2aj8yijjg20sb",
+  "url": "https://doi.org/10.65161/recu2aj8yijjg20sb",
+  "source": "openalex",
+  "categories": [
+   "Photoelectrochemistry",
+   "Hydrogen Evolution",
+   "Water Splitting",
+   "Co-catalysts & Surface",
+   "Semiconductor Materials",
+   "Mechanism & Charge Dynamics",
+   "Z-Scheme & Heterojunctions"
+  ],
+  "tags": [
+   "Band Gap",
+   "Doping",
+   "Heterostructures",
+   "Hydrogen Evolution",
+   "Photoanodes",
+   "Photoelectrochemistry",
+   "Water Splitting",
+   "ZnO"
+  ],
+  "relevance_score": 96,
+  "affiliations": [],
+  "added": "2027-01-02"
+ },
+ {
+  "id": "e1deaa5f17723d07",
+  "title": "Molecular structure-dependent interfacial modulation of atomically precise palladium-silver nanocluster/semiconductor for photocatalytic hydrogen evolution",
+  "authors": [
+   "Xiao-He Liu",
+   "Rui Yuan",
+   "Wenxin Ma",
+   "Jingrong Wang",
+   "Aihua Cheng",
+   "Yu Wang"
+  ],
+  "journal": "Journal of Colloid and Interface Science",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-30",
+  "year": 2026,
+  "doi": "10.1016/j.jcis.2026.142312",
+  "url": "https://doi.org/10.1016/j.jcis.2026.142312",
+  "source": "openalex",
+  "categories": [
+   "Hydrogen Evolution",
+   "Semiconductor Materials"
+  ],
+  "tags": [
+   "Hydrogen Evolution",
+   "Photocatalysis",
+   "Semiconductors"
+  ],
+  "relevance_score": 64,
+  "affiliations": [
+   "Xi'an University of Science and Technology",
+   "Humboldt-Universität zu Berlin"
+  ],
+  "added": "2027-01-02"
  },
  {
   "id": "da2461caf7ff7361",
@@ -10050,6 +10196,44 @@
   "added": "2026-12-17"
  },
  {
+  "id": "40a0c5436711a375",
+  "title": "Energetics and Pathways of the First Hole Transfer at TiO2(001)/Water Interface.",
+  "authors": [
+   "Fengshuang Han",
+   "Kang Chen",
+   "Wanli Ma",
+   "Mengtian Li",
+   "Yibo Wang",
+   "Liya Zhu",
+   "Xiao Chen",
+   "Weishu Wang"
+  ],
+  "journal": "ACS omega",
+  "publisher": "",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.1021/acsomega.6c08255",
+  "url": "https://doi.org/10.1021/acsomega.6c08255",
+  "source": "pubmed",
+  "categories": [
+   "Semiconductor Materials",
+   "Water Splitting",
+   "Computational & DFT"
+  ],
+  "tags": [
+   "DFT",
+   "First-Principles",
+   "Molecular Dynamics",
+   "Oxygen Evolution",
+   "Photocatalysis",
+   "TiO2",
+   "Water Splitting"
+  ],
+  "relevance_score": 72,
+  "affiliations": [],
+  "added": "2027-01-02"
+ },
+ {
   "id": "3d174cc0661e73dd",
   "title": "Green combustion synthesis of a copper zirconium nickel ternary metal oxide using the Ocimum tenuiflorum leaf extract: photocatalytic and electrochemical sensor applications",
   "authors": [
@@ -10735,6 +10919,33 @@
   "relevance_score": 60,
   "affiliations": [],
   "added": "2026-12-16"
+ },
+ {
+  "id": "b01fdfc71819ba38",
+  "title": "Molecular characteristics and disinfection by-product formation potential of microplastic-derived dissolved organic matter from plastics with contrasting UV stabilizer formulations.",
+  "authors": [
+   "Yuhong Jin",
+   "Yeon Jung Cho",
+   "Kangmin Chon",
+   "Yun Kyung Lee",
+   "Jin Hur"
+  ],
+  "journal": "Water research X",
+  "publisher": "",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1016/j.wroa.2026.100656",
+  "url": "https://doi.org/10.1016/j.wroa.2026.100656",
+  "source": "pubmed",
+  "categories": [
+   "Pollutant Degradation"
+  ],
+  "tags": [
+   "Photodegradation"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2027-01-02"
  },
  {
   "id": "af233435887a401f",
@@ -12006,6 +12217,34 @@
   "relevance_score": 48,
   "affiliations": [],
   "added": "2026-12-16"
+ },
+ {
+  "id": "48851110ef4251b0",
+  "title": "Nickel(II) Pincer Complex Mediated C-O Bond Formation for Aryl Ether Synthesis.",
+  "authors": [
+   "Raja Shekhar Kondrapolu",
+   "Paul Omituyaki",
+   "Peter K Szwedo",
+   "Md Mohsin Patwary",
+   "Anindya Ghosh"
+  ],
+  "journal": "ACS omega",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1021/acsomega.6c10636",
+  "url": "https://doi.org/10.1021/acsomega.6c10636",
+  "source": "pubmed",
+  "categories": [
+   "Photoredox & Organic Synthesis"
+  ],
+  "tags": [
+   "Cross-Coupling",
+   "Photocatalysis"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2027-01-02"
  },
  {
   "id": "416102c96caefdf9",
